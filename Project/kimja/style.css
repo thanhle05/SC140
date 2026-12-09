@@ -55,7 +55,7 @@ body {
     max-width: 1200px;
 }
 
-section h1 {
+.menu h2, .reservation h2, .newsheader h2, .galleryheader h2, .contact h2 {
     font-size: 2em;
     margin-bottom: 30px;
     text-align: center;
