@@ -1,0 +1,21 @@
+nav a {
+    text-decoration: none;
+    padding: 10px;
+    margin: 0 5px;
+    border: 1px solid #ccc;
+    color: #d58686;
+}
+
+nav a:hover {
+    background-color: #e98fb6;
+    color: #fff;
+}
+
+main div {
+    background-color: #c995ec;
+    margin-bottom: 50px;
+}
+
+#footer {
+    color: #b1a8a8;
+}

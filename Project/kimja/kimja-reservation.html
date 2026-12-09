@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>KIMJA Reservation</title>
+</head>
+<body>
+    <header>
+        <h1>KIMJA</h1>
+    </header>
+
+    <nav>
+        <a href="kimja.html">Home</a>
+        <a href="kimja-menu.html">Menu</a>
+        <a href="kimja-reservation.html" class="active">Reservation</a>
+        <a href="kimja-news&events.html">News & Events</a>
+        <a href="kimja-gallery.html">Gallery</a>
+        <a href="kimja-contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <section class="reservation">
+            <h1>Reservation</h1>
+            <p>Reserve your table at KIMJA for a memorable dining experience.</p>
+
+
+            <form action="#" method="post" class="reservationform">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+                <label for="date">Reservation Date:</label>
+                <input type="date" id="date" name="date" required>
+                <label for="time">Reservation Time:</label>
+                <input type="time" id="time" name="time" required>
+                <label for="guests">Number of Guests:</label>
+                <input type="number" id="guests" name="guests" min="1" required>
+                <button type="submit">Submit Reservation</button>
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Thanh Le. All rights reserved.</p>
+    </footer>
+</body>
+</html>

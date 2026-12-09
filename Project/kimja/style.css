@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+header {
+    background-color: #FFC2D4;
+    padding: 70px;
+    text-align: center;
+}
+
+nav {
+    background-color: #FFD1DC;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+nav a.active {
+    font-weight: bold;
+    background-color: #FF7AA2;
+    border-radius: 5px;
+    padding: 10px 10px;
+}
+
+nav a:hover {
+    font-weight: bold;
+    color: #8A2846;
+}
+
+main {
+    padding: 20px;
+}
+
+footer {
+    background-color: #FFC2D4;
+    padding: 20px;
+    text-align: center;
+}
+
+body {
+    width: 90%;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+section h1 {
+    font-size: 2em;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.menugrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.menucard {
+    background-color: #a8d4ab;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.menucard img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.menuinfo {
+    padding: 10px;
+}
+
+.price {
+    font-style: italic;
+    color: #533b4d;
+}
+
+.catering {
+    margin-top: 40px;
+}
+
+.catering table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.catering th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.catering th {
+    background-color: #f2f2f2;
+}
+
+.reservation {
+    max-width: 650px;
+    margin: 0 auto;
+
+}
+
+.reservation p {
+    text-align: center;
+    
+}
+.reservationform {
+    margin: 50px auto;
+    background-color: #E4E3D3;
+}
+
+
+
+
+    
+
+
