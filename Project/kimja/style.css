@@ -2,12 +2,17 @@
 
 body {
     font-family: 'Inter', sans-serif;
+    box-sizing: border-box;
 }
 
 header {
     background-color: #FFC2D4;
     padding: 70px;
     text-align: center;
+}
+
+header h1{
+    font-size: 3em;
 }
 
 nav {
@@ -115,9 +120,269 @@ section h1 {
     
 }
 .reservationform {
+    max-width: 650px;
     margin: 50px auto;
     background-color: #E4E3D3;
+    padding: 30px;
+    border-radius: 20px;
+    
 }
+
+.reservationform label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.reservationform input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+.reservationform button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #FF7AA2;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.reservationform button:hover {
+    background-color: #8A2846;
+}
+
+.newsheader p {
+    text-align: center;
+    font-size: 1em;
+    color: #555;
+}
+
+.events {
+    margin: 40px auto;
+}
+
+.eventcard {
+    background-color: #E4E3D3;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    height: 280px;
+    box-sizing: border-box;
+}
+
+.eventcard img {
+    float: left;
+    width: 35%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+.eventinfo {
+    padding: 10px;
+}
+
+.news {
+    margin: 40px auto;
+}
+
+.newscard {
+    background-color: #E4E3D3;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    height: 280px;
+    box-sizing: border-box;
+}
+
+.newscard img {
+    float: left;
+    width: 35%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+.newsinfo {
+    padding: 10px;
+}
+
+.date {
+    font-weight: bold;
+    font-style: italic;
+    font-size: 0.9em;
+    color: #337357;
+}
+
+.galleryheader {
+    margin: 40px auto;
+}
+
+.galleryheader p {
+    text-align: center;
+    font-size: 1em;
+    color: #555;
+}
+
+.gallerycontent {
+    text-align: center;
+    margin: 40px auto;
+}
+
+.gallerypicture {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.gallerypicture figure {
+    margin: 30px auto;
+}
+
+.gallerypicture img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    object-fit: cover;
+}
+
+.gallerypicture figcaption {
+    text-align: center;
+    margin: 10px auto;
+    font-style: italic;
+    line-height: 1;
+    color: #555;
+}
+
+.contact {
+    margin: 40px auto;
+}
+
+.contact p {
+    text-align: center;
+    font-size: 1em;
+    color: #555;
+}
+
+.contactform {
+    margin: 40px auto;
+    max-width: 700px;
+}
+
+.contactform input,
+.contactform textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+.contactform button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #6D9F71;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contactform button:hover {
+    background-color: #B9375E;
+}
+
+.visitus {
+    margin: 70px auto;
+    text-align: center;
+}
+
+.welcome {
+    background-color: #FFCAD4;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.welcome img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.welcome-text {
+    padding: 20px;
+}
+
+.welcome-text h2 {
+    font-size: 2em;
+    color: #B9375E;
+}
+
+.welcome-text h3 {
+    font-size: 1em;
+    color: #555;
+}
+
+section {
+    margin-bottom: 100px;
+}
+
+.source {
+    font-size: 0.9em;
+    color: #555;
+}
+
+.source a {
+    color: #6D9F71;
+    text-decoration: none;
+}
+
+.source a:hover {
+    font-weight: bold;
+}
+
+@media (max-width: 900px) {
+    .gallerypicture {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menugrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .menugrid {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        align-items: center;
+        padding: 10px;
+    }
+
+    nav a.active {
+        padding: 4px;
+    }
+}
+
+
 
 
 
