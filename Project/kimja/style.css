@@ -356,6 +356,10 @@ section {
     font-weight: bold;
 }
 
+iframe {
+    border: none;
+}
+
 @media (max-width: 900px) {
     body {
         width: 100%;
